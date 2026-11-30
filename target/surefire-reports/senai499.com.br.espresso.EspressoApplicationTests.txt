@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: senai499.com.br.espresso.EspressoApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.663 s -- in senai499.com.br.espresso.EspressoApplicationTests
